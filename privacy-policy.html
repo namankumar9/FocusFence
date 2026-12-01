@@ -16,12 +16,12 @@ li { margin: 4px 0; }
 <body>
 
 <h1>Privacy Policy &mdash; Ultimate Blocker</h1>
-<p class="muted">Last updated: November 17, 2026. Ultimate Blocker was
+<p class="muted">Last updated: December 1, 2026. Ultimate Blocker was
 previously called FocusFence &ndash; Website Blocker.</p>
 
 <h2>Summary</h2>
 <p>Ultimate Blocker works on your device. Nothing is sent anywhere unless
-you choose to sign in to sync or connect Beeminder. It never collects your browsing history or
+you choose to sign in to sync. It never collects your browsing history or
 the contents of pages you visit. We don't sell or share your data, and
 there are no ads or analytics.</p>
 
@@ -35,40 +35,43 @@ settings can be the same on all your devices:</p>
   <li>Your settings, such as your groups, blocked sites, schedules and
       breaks.</li>
   <li>Your device names and types.</li>
+  <li>The time you spend on the sites of your goals, so a goal's progress
+      can add up across all your devices. This happens whenever you're
+      signed in; it doesn't record which sites or pages you visited.</li>
   <li>If you turn on usage sharing: your break times and the time spent
       on sites you have put a usage limit on.</li>
-  <li>If you connect Beeminder with the Connect Beeminder button: the key
-      Beeminder gives the extension, so your other devices can use it.</li>
 </ul>
 <p>This data is used only to sync the extension between your devices.</p>
 
-<h2>If you connect Beeminder</h2>
-<p>Connecting Beeminder is optional. If you do, the extension sends the
-minutes you spent each day on the sites of the groups you link to a
-Beeminder goal, along with this device's name, to your own Beeminder
-account. It doesn't send which sites or pages you visited. If you connect
-with the Connect Beeminder button while signed in to sync, the key Beeminder
-gives the extension is stored with your account and deleted when you
-disconnect Beeminder; a personal token you paste in instead stays on that
-device.
-<a href="https://www.beeminder.com/privacy">Beeminder's privacy policy</a>
-covers that data.</p>
+<h2>If a goal has a &ldquo;mail of shame&rdquo;</h2>
+<p>A goal can carry a &ldquo;mail of shame&rdquo;: if you miss it, the
+extension asks our server to email an address you chose, so that person
+knows you slipped. To send it, the address you entered and the goal's name
+and a short summary (such as &ldquo;at least 60 minutes a day&rdquo;) are
+sent to our server and on to <a href="https://resend.com/legal/privacy-policy">Resend</a>,
+which delivers the email. We don't store the address or the message &mdash;
+only a count of how many such emails your account sends each day, to prevent
+abuse. Only turn this on with an address whose owner is OK with it. It needs
+you signed in to sync.</p>
+
 <h2>Who else handles it</h2>
 <p>Synced data is stored with <a href="https://supabase.com/privacy">Supabase</a>
-in Japan. Account emails are sent through
+in Japan. Account emails and any &ldquo;mail of shame&rdquo; are sent through
 <a href="https://resend.com/legal/privacy-policy">Resend</a>. If you sign in
 with Google, <a href="https://policies.google.com/privacy">Google</a>
 handles that sign-in.</p>
 
 <h2>How long we keep it</h2>
-<p>Break and usage times are deleted after 7 days. The rest is kept while
-your account exists.</p>
+<p>Break times are deleted after 7 days, and the time counted on your
+usage-limited and goal sites after 16 days. The rest is kept while your
+account exists.</p>
 
 <h2>Your choices</h2>
 <p>You can use the extension fully without an account, turn usage sharing
-off, disconnect Beeminder, and remove devices from your account at any
-time on the Sync &amp; Backup tab.
-In Firefox, the extension asks your permission before sending any data.</p>
+off, and remove devices from your account at any time on the Sync &amp;
+Backup tab. Goal-site time syncs while you're signed in; sign out to stop
+that. In Firefox, the extension asks your permission before sending any
+data.</p>
 
 <h2>Security and children</h2>
 <p>Data is sent over encrypted connections, and each account can access
